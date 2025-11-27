@@ -1,0 +1,27 @@
+    1  mkdie lab1
+    2  ls
+    3  mkdir lab1
+    4  ls
+    5  touch file1
+    6  ls
+    7  history
+    8  echo $HISTSIZE
+    9  echo $USER
+   10  echo $PATH
+   11  man ls
+   12  echo "Hello"; echo"Hi"
+   13  cd lab1
+   14  ls
+   15  mkdir labfile
+   16  ls
+   17  cd Labfile/
+   18  cd labfile/
+   19  touch doc1.txt doc2.txt
+   20  ls
+   21  cd
+   22  tree lab1
+   23  whoami
+   24  pwd
+   25  man history
+   26  history | tail -n 5
+   27  history > lab1/commands_history.txt
